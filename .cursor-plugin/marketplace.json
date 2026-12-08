@@ -1,0 +1,34 @@
+{
+  "name": "jaselton-grok-plugins",
+  "owner": {
+    "name": "John Aselton"
+  },
+  "metadata": {
+    "description": "Open-source plugins for Grok Build and Grok Bot.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "boards-and-commissions",
+      "source": "./plugins/boards-and-commissions",
+      "description": "Find, track and apply for seats on city, county, school and special-district boards and commissions anywhere in the US."
+    }
+  ]
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
