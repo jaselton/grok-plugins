@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Boards and Commissions">
+  <rect width="512" height="512" rx="96" fill="#12284c"/>
+  <g fill="#f4f1ea">
+    <polygon points="256,104 108,188 404,188"/>
+    <rect x="108" y="196" width="296" height="22" rx="4"/>
+    <rect x="132" y="232" width="36" height="136" rx="6"/>
+    <rect x="200" y="232" width="36" height="136" rx="6"/>
+    <rect x="276" y="232" width="36" height="136" rx="6"/>
+    <rect x="344" y="232" width="36" height="136" rx="6"/>
+    <rect x="108" y="382" width="296" height="22" rx="4"/>
+  </g>
+  <circle cx="256" cy="156" r="14" fill="#e0b341"/>
+  <rect x="88" y="420" width="336" height="14" rx="7" fill="#e0b341"/>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
