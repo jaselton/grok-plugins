@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "boards-and-commissions",
+  "version": "0.1.0",
+  "description": "Find, track and apply for seats on city, county, school and special-district boards and commissions anywhere in the US. Skills for openings, vacancy watch, meeting agendas, roster and rules research, applications, and outreach.",
+  "author": {
+    "name": "John Aselton"
+  },
+  "homepage": "https://github.com/jaselton/grok-plugins/tree/main/plugins/boards-and-commissions",
+  "repository": "https://github.com/jaselton/grok-plugins",
+  "license": "MIT",
+  "keywords": ["civic", "government", "boards", "commissions", "volunteer", "local-government", "public-meetings", "elections"]
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
